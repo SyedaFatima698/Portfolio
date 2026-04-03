@@ -1,6 +1,8 @@
+"use client";
 import React from "react";
 import Image from "next/image";
 import { FiDownload } from "react-icons/fi";
+import { motion } from "framer-motion";
 
 function AboutSection() {
   return (
@@ -38,25 +40,39 @@ function AboutSection() {
                     </p>
                   </div>
                 </div>
-               <a href="/fatima_cv.pdf" target="_blank"> <button className="px-[32px] py-[16px] w-full cursor-pointer bg-[#55e6a5] hover:bg-[#ffcc15] text-[18px] font-semibold flex items-center gap-3 transition-colors duration-300">
-                  DOWNLOAD CV <FiDownload />
-                </button></a>
+                <a href="/fatima_cv.pdf" target="_blank">
+                  {" "}
+                  <button className="px-[32px] py-[16px] w-full cursor-pointer bg-[#55e6a5] hover:bg-[#ffcc15] text-[18px] font-semibold flex items-center gap-3 transition-colors duration-300">
+                    DOWNLOAD CV <FiDownload />
+                  </button>
+                </a>
               </div>
             </div>
 
             <div className="w-full sm:w-1/2 lg:w-1/2 px-4 m-auto">
-              <div className=" overflow-hidden h-full m-auto">
-                <div className="w-[92%] h-[500px]  mt-[-60px]  flex justify-end ml-auto bg-[#55e6a5]"></div>
+              <motion.div
+                className="overflow-hidden h-full m-auto"
+                initial={{ opacity: 0, x: 100 }} // start offscreen to the right
+                whileInView={{ opacity: 1, x: 0 }} // slide into place
+                viewport={{ once: true, amount: 0.8 }} // trigger once when 30% visible
+                transition={{
+                  type: "spring",
+                  stiffness: 100,
+                  damping: 20,
+                  duration: 1,
+                }}
+              >
+                <div className="w-[92%] h-[500px] mt-[-60px] flex justify-end ml-auto bg-[#55e6a5]"></div>
                 <div className="">
                   <Image
                     src={"/about_profile.png"}
                     alt="profile"
                     width={450}
                     height={200}
-                    className=" shadow-md mt-20 mt-[-400px]"
+                    className="shadow-md mt-20 mt-[-400px]"
                   />
                 </div>
-              </div>
+              </motion.div>
             </div>
           </div>
         </div>
