@@ -43,9 +43,9 @@ function HeroSection() {
               <p className="text-[20px] text-[#ffffff92] pb-5">
                 Hi, I'm Fatima — a Junior MERN Stack Developer from Karachi...
               </p>
-              <button className="px-[32px] py-[16px] cursor-pointer bg-[#55e6a5] hover:bg-[#ffcc15] text-[18px] font-semibold flex items-center gap-4 transition-colors duration-300">
+              <a href="/fatima_cv.pdf" target="_blank" ><button className="px-[32px] py-[16px] cursor-pointer bg-[#55e6a5] hover:bg-[#ffcc15] text-[18px] font-semibold flex items-center gap-4 transition-colors duration-300">
                 DOWNLOAD CV <FiDownload />
-              </button>
+              </button></a>
             </div>
           </div>
           <div className="w-full sm:w-1/2 lg:w-1/2 px-4">

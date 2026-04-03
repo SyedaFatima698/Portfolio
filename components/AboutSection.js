@@ -38,9 +38,9 @@ function AboutSection() {
                     </p>
                   </div>
                 </div>
-                <button className="px-[32px] py-[16px] w-full cursor-pointer bg-[#55e6a5] hover:bg-[#ffcc15] text-[18px] font-semibold flex items-center gap-3 transition-colors duration-300">
+               <a href="/fatima_cv.pdf" target="_blank"> <button className="px-[32px] py-[16px] w-full cursor-pointer bg-[#55e6a5] hover:bg-[#ffcc15] text-[18px] font-semibold flex items-center gap-3 transition-colors duration-300">
                   DOWNLOAD CV <FiDownload />
-                </button>
+                </button></a>
               </div>
             </div>
 

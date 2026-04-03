@@ -60,7 +60,7 @@ function EducationAndSkillSection() {
             <div className="w-full sm:w-1/2 lg:w-1/2 px-4 m-auto my-8">
               <div className="overflow-hidden h-full ">
                 <button className="px-[32px] py-[16px] border-2 border-[#55e6a5] text-[#55e6a5] text-[18px] font-semibold flex items-center gap-4">
-                  2026 - 202-
+                  2026 - 2029
                 </button>
                 <h1 className="text-[30px] font-extrabold text-white py-5 uppercase">
                   Virtual University
